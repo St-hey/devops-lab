@@ -62,4 +62,4 @@ jobs:
               curl -fs http://localhost:8088/health && exit 0
               sleep 5
             done
-            echo "헬스체크 실패 → 롤백 필요1" && exit 1
+            echo "헬스체크 실패 → 롤백 필요11" && exit 1
